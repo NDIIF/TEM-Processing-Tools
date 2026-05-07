@@ -1,6 +1,6 @@
 # EMD Video to MP4
 
-Converts Velox .emd video files to .mp4 format.
+Processes DPC imaging of magnetic domains.  Allows background subtraction of multiple files, and can generate arrows showing the direction and magnitude of the magnetic field.
 
 ## Requirements
 Install packages with:
