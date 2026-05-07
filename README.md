@@ -1,14 +1,40 @@
 # TEM-Processing-Tools
-This repository contains codes used for the exportation and processing of transmission electron microscopy data.
 
-Currently, there are three codes available:
-1. Processing of DPC data for magnetic imaging
-2. Conversion of EMD videos to individual .tiff and/or .mrc files
-3. Conversion of EMD videos to .mp4 videos
+Python-based tools for processing TEM/STEM data recorded in Thermo Fisher Velox `.emd` format.
 
-The installation instructions and more details for each code can be found either in their respective Readme's or the file "NDIIF TEM Code General Installation and Use Instructions.pdf".
+---
 
-The required python packages for each code can be installed by (without quotations):
-1. DPC data: "pip install numpy hyperspy matplotlib scipy scikit-image matplotlib-scalebar"
-2. EMD to Tiff/MRC: "pip install numpy hyperspy tqdm tifffile mrcfile"
-3. EMD to MP4: "pip install numpy hyperspy matplotlib matplotlib-scalebar tqdm"
+## Available Tools
+
+### EMD Video to MP4
+Convert Velox `.emd` videos into `.mp4` movies with optional playback speed adjustment.
+
+### EMD Video to Individual Files
+Export `.emd` video frames as `.tiff` or `.mrc` images.
+
+### EMD DPC Processing
+Process DPC datasets to optionally subtract backgrounds and generate magnetic domain maps with vector overlays.
+
+---
+
+## Installation
+
+See:
+
+- General Installation and Use Instructions PDF
+
+---
+
+## Quick Start
+
+1. Install Anaconda
+2. Install required packages
+3. Download desired script or executable
+4. Run using Spyder
+
+
+---
+
+## License
+
+MIT License
