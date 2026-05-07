@@ -1,0 +1,11 @@
+# EMD Video to MP4
+Processes EMD files of videos to export as an .mp4 video.
+
+## Requirements
+Install packages with:
+
+pip install numpy hyperspy matplotlib matplotlib-scalebar tqdm
+
+## Usage
+Run:
+EMD_Video_to_MP4_Video.py
