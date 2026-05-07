@@ -1,6 +1,5 @@
-# EMD Video to MP4
-
-Processes DPC imaging of magnetic domains.  Allows background subtraction of multiple files, and can generate arrows showing the direction and magnitude of the magnetic field.
+# DPC
+Processes EMD files of DPC imaging for magnetic domains.  Allows background subtraction of multiple files, and can generate arrows showing the direction and magnitude of the magnetic field.
 
 ## Requirements
 Install packages with:
@@ -9,4 +8,4 @@ pip install numpy hyperspy matplotlib scipy scikit-image matplotlib-scalebar
 
 ## Usage
 Run:
-python EMD_Video_to_MP4_Video.py
+EMD_DPC_Processing.py
