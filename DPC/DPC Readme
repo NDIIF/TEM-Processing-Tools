@@ -1,0 +1,12 @@
+# EMD Video to MP4
+
+Converts Velox .emd video files to .mp4 format.
+
+## Requirements
+Install packages with:
+
+pip install numpy hyperspy matplotlib scipy scikit-image matplotlib-scalebar
+
+## Usage
+Run:
+python EMD_Video_to_MP4_Video.py
