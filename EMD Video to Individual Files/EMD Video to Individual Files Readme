@@ -1,0 +1,11 @@
+# EMD Video to Individual Files
+Processes EMD files of videos to export each frame as a .tiff and/or .mrc file.
+
+## Requirements
+Install packages with:
+
+pip install numpy hyperspy tqdm tifffile mrcfile
+
+## Usage
+Run:
+EMD_Video_to_Individual_Files.py
