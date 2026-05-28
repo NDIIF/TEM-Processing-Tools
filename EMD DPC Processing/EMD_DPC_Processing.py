@@ -209,7 +209,7 @@ def process_data(file, sigma, binning, arrows, scale, scalebar):
     pixel = float(h.BinaryResult.PixelSize.width)
     fontprops = {"family": 'Arial', "size": 16}
     if scalebar:
-        scalebar = ScaleBar(pixel, 'm', location='lower left', pad=0.5, border_pad=0.5, font_properties = fontprops)
+        scalebar = ScaleBar(pixel*binning, 'm', location='lower left', pad=0.5, border_pad=0.5, font_properties = fontprops)
         ax.add_artist(scalebar)
 
     # Add inset for color wheel
@@ -235,7 +235,7 @@ def process_data(file, sigma, binning, arrows, scale, scalebar):
     pixel = float(h.BinaryResult.PixelSize.width)
     fontprops = {"family": 'Arial', "size": 16}
     if scalebar:
-        scalebar = ScaleBar(pixel, 'm', location='lower left', pad=0.5, border_pad=0.5, font_properties = fontprops)
+        scalebar = ScaleBar(pixel*binning, 'm', location='lower left', pad=0.5, border_pad=0.5, font_properties = fontprops)
         ax.add_artist(scalebar)
 
     filename = file[:-4] + ".tif"
